@@ -13,6 +13,3 @@ Deze datingsite is het meest serieus van de 3 datingplatforms die ik heb onderzo
 (Hier moet een foto van mijn benchmark maar weet ff niet hoe dat moet)
 
 [[/Users/Jade/Documents/School/CMD/Jaar2/Blok3/Benchmark-creation.pdf]]
-
-
-/Users/Jade/Documents/School/CMD/Jaar2/Blok3/Benchmark-creation.png
