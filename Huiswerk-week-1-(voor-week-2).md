@@ -10,7 +10,7 @@ Deze app is bedoeld voor selective daten met inspirerende singles, zo noemen zij
 ### Pepper
 Deze datingsite is het meest serieus van de 3 datingplatforms die ik heb onderzocht. Er zijn hele uitgebreide filters te kiezen en ook worden de eigen interesses goed uitgelicht. Het leuke aan pepper is dat de site zelf vragen stelt die jij dan kan beantwoorden. Deze beantwoordde vragen kunnen jouw kijkers dan zien. Ik heb het idee dat deze site bedoeld is voor lange serieuze relaties. 
 
-![
-(Hier moet een foto van mijn benchmark maar weet ff niet hoe dat moet)
+![Benchmark-creation](https://user-images.githubusercontent.com/24520560/74514764-869fa500-4f0d-11ea-8e0e-cfea60b29c5c.jpg)
 
-[[/Users/Jade/Documents/School/CMD/Jaar2/Blok3/Benchmark-creation.pdf]]
+
+## Styleguide
