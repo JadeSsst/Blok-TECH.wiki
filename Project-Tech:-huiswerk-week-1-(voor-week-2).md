@@ -14,3 +14,7 @@ Deze datingsite is het meest serieus van de 3 datingplatforms die ik heb onderzo
 
 
 ## Styleguide
+Voor mijn styleguide heb ik de websites/apps van de drie datingsites bekeken. Hier heb ik een overzicht van gemaakt zodat duidelijk wat voor style er gehanteerd wordt.
+
+![Style guide](https://user-images.githubusercontent.com/24520560/75186659-ad00e400-5748-11ea-8be9-8716164f9bc3.jpg)
+
