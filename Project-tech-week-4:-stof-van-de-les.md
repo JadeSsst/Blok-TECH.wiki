@@ -1,0 +1,27 @@
+## Coding standards
+
+code quality: wat is slechte code? 
+- complex, onlogisch, rommeltje, werkt niet  
+- denk aan witregels en consistentie!
+
+Waarom is goede code belangrijk?
+- makkelijk te debuggen voor andere developers  
+- tijdbesparend voor als je er verder op wil werken  
+
+## Linters
+Lint, or a linter, is tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs
+
+Linting is the process of checking the source code for **programmatic** as well as **stylistic** errors. 
+
+_Voorbeeld_: linting zorgt ervoor dat onderstaande allebei werken, maar met semicolon is het netter en handiger. Want js plaatst overal op een lijn een semicolon achter als js er geen ziet. Soms is dat niet handig als je bijv een andere style hanteert. 
+```js
+var foo = 'string';
+var foo = 'string'
+```
+#### Linting research
+- Linting is the process of running a program that will analyse code for potential errors  
+- Lint was the name of a program that would go through your C code and identify problems before you compiled, linked, and ran it. It was a static checker, much like FindBugs today for Java.  
+- LINTING SCHEELT TIJD
+
+Stylistic errors = 
+Syntax error = verkeerd opgeschreven hoe een bijvoorbeeld een bepaald element werkt. haakjes vergeten, spelfout, etc.
