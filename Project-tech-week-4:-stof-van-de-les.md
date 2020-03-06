@@ -23,5 +23,17 @@ var foo = 'string'
 - Lint was the name of a program that would go through your C code and identify problems before you compiled, linked, and ran it. It was a static checker, much like FindBugs today for Java.  
 - LINTING SCHEELT TIJD
 
-Stylistic errors = 
+Stylistic errors =   
 Syntax error = verkeerd opgeschreven hoe een bijvoorbeeld een bepaald element werkt. haakjes vergeten, spelfout, etc.
+
+**.editorconfig** is ook een helper, maar die doet achter de schermen ook al dingen. Voor formatting van je files.  
+**.eslintignore** werkt hetzelfde als gitignore  
+**.eslintrc.json**  
+
+RULES voorbeelden     
+- "no-multiple-empty-lines": "error"; ("warn" kan ook)   
+- "brace-style": "error"; ("warn" kan ook)  
+- "max-depth": ["error", 3]; ("warn" kan ook)  
+
+## Extensions
+Er zijn verschillende plugins die je kan downloaden om je editor (Atom) te stylen. Ook kleuren thema's en andere dingen om te customizen. Bij Atom en dan preferences. 
