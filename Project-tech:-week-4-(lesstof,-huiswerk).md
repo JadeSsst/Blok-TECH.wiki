@@ -37,3 +37,10 @@ RULES voorbeelden
 
 ## Extensions
 Er zijn verschillende plugins die je kan downloaden om je editor (Atom) te stylen. Ook kleuren thema's en andere dingen om te customizen. Bij Atom en dan preferences. 
+
+## MOSCOW
+In mijn moscow lijst heb ik de 4 belangrijke functionaliteiten gezet. Dit zijn de sliders, de buttons, hoe de filteroptie wordt weergegeven en er moet een resultaten pagina zijn. De must haves en de should haves komen voor in mijn feature, de could haves en would haves komen alleen voor in de feature als hier nog tijd voor gaat zijn.
+
+![MOSCOW](https://user-images.githubusercontent.com/24520560/77078885-7e002a00-69f7-11ea-99f2-1d22d084b3aa.jpg)
+
+
