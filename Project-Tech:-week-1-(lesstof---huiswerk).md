@@ -18,3 +18,5 @@ Voor mijn styleguide heb ik de websites/apps van de drie datingsites bekeken. Hi
 
 ![Style guide](https://user-images.githubusercontent.com/24520560/75186659-ad00e400-5748-11ea-8be9-8716164f9bc3.jpg)
 
+Zals te zien in de styleguide hanteren de onderzochte datingapps voornamelijk de zelfde soort kleuren. Dit zijn wit, roze en blauw. Oftewel eigenlijk de standaard kleuren van jongens en meisjes. Van deze kleuren zal ik zelf ook gebruik gaan maken in mijn feature.
+
