@@ -1,1 +1,10 @@
-![technologie-toekomst-adobestock](https://user-images.githubusercontent.com/24520560/77060639-2ce13d80-69d9-11ea-9987-52a94df814d7.jpg)
+![technologie-toekomst-adobestock](https://user-images.githubusercontent.com/24520560/77061175-1be4fc00-69da-11ea-97e6-c4119c16b4c3.jpg)
+***
+**Door student**: Jade Schreuder   
+**Vak**: project tech  
+
+***
+
+
+
+
