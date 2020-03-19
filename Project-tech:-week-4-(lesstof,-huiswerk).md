@@ -26,8 +26,8 @@ var foo = 'string'
 Stylistic errors =   
 Syntax error = verkeerd opgeschreven hoe een bijvoorbeeld een bepaald element werkt. haakjes vergeten, spelfout, etc.
 
-**.editorconfig** is ook een helper, maar die doet achter de schermen ook al dingen. Voor formatting van je files.  
-**.eslintignore** werkt hetzelfde als gitignore  
+**.editorconfig** is ook een helper, maar die doet achter de schermen ook al dingen. Voor formatting van je files. Zoals vermeld wordt op hun website _'EditorConfig helps maintain consistent coding styles for multiple developers working on the same project across various editors'_. EditorConfig is dus een file format.  
+**.eslintignore** werkt hetzelfde als gitignore    
 **.eslintrc.json**  
 
 RULES voorbeelden     
