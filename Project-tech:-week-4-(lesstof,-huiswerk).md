@@ -37,6 +37,9 @@ RULES voorbeelden
 
 ## Extensions
 Er zijn verschillende plugins die je kan downloaden om je editor (Atom) te stylen. Ook kleuren thema's en andere dingen om te customizen. Bij Atom en dan preferences. 
+De extensies die ik geïnstalleerd heb zijn:  
+- atom-clock -> Display a customizable clock in the status bar, geinstalleerd met de command $ apm install atom-clock  
+- teletype -> An Atom package that lets developers share their workspace with team members and collaborate on code in real time. Dit leek mij handig voor misschien een keer in de toekomst. Een soort google drive gedeelde workspace idee. $ apm install teletype
 
 ## MOSCOW
 In mijn moscow lijst heb ik de 4 belangrijke functionaliteiten gezet. Dit zijn de sliders, de buttons, hoe de filteroptie wordt weergegeven en er moet een resultaten pagina zijn. De must haves en de should haves komen voor in mijn feature, de could haves en would haves komen alleen voor in de feature als hier nog tijd voor gaat zijn.
