@@ -4,5 +4,6 @@ Rechts in het menu is mijn huiswerk, lesstof en onderzoek te zien van het projec
 ***
 **Door student**: Jade Schreuder   
 **Vak**: project tech  
+**Gezamelijke GitHub pagina:** https://github.com/MarvinMichel/blush
 
 ***
