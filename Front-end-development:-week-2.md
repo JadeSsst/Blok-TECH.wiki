@@ -36,7 +36,7 @@ node is bijv p, h1 etc. DOM is document object model, dit is de structuur van de
 Voor de styling gebruiken we CSS, _Cascading Style Sheets_. 
 
 
-
+_Opdracht verder behandeld in de les, nog steeds erg lastig.._
 ```html
 <h1>Heading with a <span>span</span> element.</h1>
 <p>A paragraph with <span>one</span>, <span>two</span>
