@@ -1,11 +1,12 @@
-Process Documentation (Job story designed in Project Tech course)
+## Proces Documentatie 
+Allereerst werd in de les verteld dat het noodzakelijk is om termen in de html/css/js in het engels te doen. Dit zodat de code makkelijk te lezen is voor iedereen in plaats van voor alleen nederlanders. 
 
-If you encounter any problems with the development of the component, post an image of the part you are struggling with (visual) and paste your current code solution in the code snippet below. If you did not encounter any problem whatsoever, post your process.
+Wat heb ik gedaan de afgelopen week?
+- Mijn feature omgebouwd zodat de termen en layout in het engels zijn
+- Mijn html duidelijker herschreven. Zo werkte ik eerst met een `<button>` bij het invoeren van de filter, maar na wat onderzoek kwam ik er achter dat ik dit moest ombouwen naar `<input type='radio'>`. De styling werd daardoor wat moeilijker maar uiteindelijk is het me gelukt.  
+- Door het opschonen van mijn html raakte ik wat classes en id's kwijt omdat dit 'mooier' is, maar dit resulteerde wel in dat ik nog eens goed naar mijn css moest gaan kijken om ervoor te zorgen dat alles bleek werken. 
+- Ik heb onderzoek gedaan naar hoe ik met javascript mijn sliders kon laten werken. Vooralsnog had ik deze wel werkend maar niet dat ze ook 'live' de waardes aan gaven. Dit wil ik gaan maken met javascript.
 
-
-
-
-Research Looping and Higher Order functions, document your findings in your Wiki and think about the implementation of these two concepts into your Feature
 ## Onderzoek
 ### Looping
 Loops herhalen een x aantal keer een stukje code tussen de accolades. Verschillende soorten loops: 
@@ -39,6 +40,9 @@ do {
    statement(s);
 } while( condition );
 ```
+
+Ik weet nog niet precies hoe ik looping ga gebruiken in mijn filter functie. Dit vind ik lastig om te bedenken omdat het volgens mij niet nodig is om een loop te hebben in een filter functie.
+ 
 ### Higher order functions
 _Voor onderzoek higher order functions zie week 5_
 
