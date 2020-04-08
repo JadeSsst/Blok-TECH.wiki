@@ -78,8 +78,7 @@ Css toegevoegd zodat alles er beter uit ziet. Uitlijning, consistentie etc.
 ![Schermafbeelding 2020-02-26 om 16 16 52](https://user-images.githubusercontent.com/24520560/75359276-7ba52700-58b4-11ea-931a-db570acbdaac.png)
 
 
-
 ##### Bronnen
-- https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/    
-- https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement    
-- https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/    
+- FreeCodeCamp. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/      
+- Veroude, S. (2015, 18 mei). Ontwikkelen met progressive enhancement · Fronteers. Geraadpleegd van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement      
+- Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/    
