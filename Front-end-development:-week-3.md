@@ -3,6 +3,7 @@
 Recursion moet voldoen aan 2 regels: 
 - een call naar zichzelf (dus herhaalt zichzelf)
 - end state/condition hebben
+> In programming terms a recursive function can be defined as a routine that calls itself directly or indirectly.
 
 voorbeeld recursive function
 ```js
@@ -59,6 +60,9 @@ De interface waardoor een browser met javascript een HTTP request kan maken heet
 
 HTTPS is veiliger dan HTTP. 
 > HTTPS prevents other people from impersonating the website you are trying to talk to and from snooping on your communication. 
+
+#### Bronnen
+- Geeks for Geeks. (2020, 19 februari). Recursive Functions. Geraadpleegd van https://www.geeksforgeeks.org/recursive-functions/
 
 
 
