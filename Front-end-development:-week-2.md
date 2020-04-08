@@ -1,9 +1,9 @@
-## In-class exercises
+## In-class exercises: progressive enhancement
 Tijdens de les heb ik ondezoek gedaan naar progressive enhancement zodat wij als klas een beter beeld zouden krijgen over wat progressive enhancement nou precies is. 
 
 > Progressive enhancement is a strategy for web design that emphasizes core web page content first. This strategy then progressively adds more nuanced and technically rigorous layers of presentation and features on top of the content as the end-user’s browser/Internet connection allow. — Wikipedia
 
-Oftewel, progressive enhancement zorgt voor een leukere beleving van de website. Progressive enhancement geeft meer vorm aan de website, bepaalde features komen beter tot zijn recht en de site ziet er beter uit. De kans is dan ook groot dat wanneer een website geen  of weinig progressive enhancement heeft toegepast, dat de website er dan ook erg statig uit ziet.
+Oftewel, progressive enhancement zorgt voor een leukere beleving van de website. Progressive enhancement geeft meer vorm aan de website, bepaalde features komen beter tot zijn recht en de site ziet er beter uit. Progressive enhancement betekent: hoe meer mogelijkheden jouw webbrowser heeft, hoe beter de website er uit komt te zien. De kans is dan ook groot dat wanneer een website geen of weinig progressive enhancement heeft toegepast, dat de website er dan ook erg statig uit ziet.
 
 ## Homework
 #### Chapter 13: JavaScript And The Browser
@@ -65,7 +65,7 @@ Voor de styling gebruiken we CSS, _Cascading Style Sheets_.
   // → 2
 </script>
 ```
-### breakdown html/css
+### Breakdown html/css
 #### HTML
 Html van het filter ontworpen. labels, buttons etc.
 
@@ -80,6 +80,6 @@ Css toegevoegd zodat alles er beter uit ziet. Uitlijning, consistentie etc.
 
 
 ##### Bronnen
-https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/  
-https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement  
-https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/  
+- https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/    
+- https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement    
+- https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/    
