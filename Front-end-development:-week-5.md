@@ -1,38 +1,9 @@
 ## In klas behandeld
-### Progressive enhancement (voorbeeld behandeld in de les, niet alles kunnen meetypen)  
-Attribute aanmaken op je html aanmaken voor je js gaat zo: **data-hamburger**. nu heb je dus een hamburger attribute aangemaakt voor in je js
-```html
-<!-- wat we nou eigenlijk doen is ondanks dat we de list (nav) aan de bovenkant van de pagina in de html zetten, op de pagina index.html krijg je door display flex en order hem toch onderaan de paigna -->
-<div class="container">
-<a class="hamburger" href='#'>Hamburger menu</a>
-<nav>
-  <ul>
-    <li><a href='#'>item 1</a></li>
-    <li><a href='#'>item 2</a></li>
-    <li><a href='#'>item 3</a></li>
-    <li><a href='#'>item 4</a></li>
-  </ul>
-</nav>
-</div>
-```
-```css
-.container {
-  display: flex;
-  fles-direction: column:
-  max-width: 4-rem;
-  margin: 0 auto;
-}
+### Progressive enhancement voorbeeld
+Attribute aanmaken op je html aanmaken voor je js gaat zo: **[data-hamburger]**. nu heb je dus een hamburger attribute aangemaakt voor in je js.
 
-nav.js {
-  position: fixed;            /* blijft kleven aan de bovenkant, linkt hem aan de viewport */
-  top: 0;
-  left: 0;
-}
+Er zijn verschillende manieren om progressive enhancement toe te passen, maar waar het om draait is dat js wat toevoegt aan de html/css. Een voorbeeld hoe dit gedaan kan worden:
 
-.hamburger {
-  align-self: flex-start;     /* zorgt ervoor dat ie niet de hele breedte pakt */
-}
-```
 ``` js
 var hamburger = document.querySelector('[data-hamburger]');
 hamburger.addEventListener('click', function(event) {
@@ -40,6 +11,26 @@ hamburger.addEventListener('click', function(event) {
   // wat er hier nu verder kan gebeuren is dat er classes worden toegekend aan elementen wanneer er dus geklikt wordt op hamburger. Deze classen kunnen dan ervoor zorgen dat er iets anders gebeurt met bijvoorbeeld transitions etc.
 }
 ```
+
+### Progressive enhancement eigen project
+In mijn eigen project ben ik bezig geweest met een mijn feature progressive enhanced maken. Dit heb ik gedaan door verschillende classen te togglen wanneer de js aan staat. Wanneer de js aanstaat is mijn feature dus het mooist. Wanneer mijn js uitstaat, werkt mijn feature nog wel naar behoren, alleen ziet het er minder mooi uit. In het voorbeeld hieronder is een klein stukje code te zien van hoe ik mijn feature progressive heb enhanced.
+
+```js
+// Const declaration
+const filterButton = document.querySelector('button');
+const section = document.querySelector('section');
+
+// Adding classes to elements
+section.classList.add('away');
+
+// function for 'when button is clicked'
+filterButton.addEventListener('click', function() {
+  event.preventDefault();
+  section.classList.toggle('apear');
+});
+```
+
+
 
 ## Huiswerk javascript concepts
 
