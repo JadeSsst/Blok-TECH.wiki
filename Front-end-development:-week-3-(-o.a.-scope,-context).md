@@ -1,3 +1,6 @@
+## Scope
+## Context
+
 ## In klas behandeld
 ### Recursion
 Recursion moet voldoen aan 2 regels: 
