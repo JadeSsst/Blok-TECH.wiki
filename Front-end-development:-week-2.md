@@ -5,6 +5,8 @@ Tijdens de les heb ik ondezoek gedaan naar progressive enhancement zodat wij als
 
 Oftewel, progressive enhancement zorgt voor een leukere beleving van de website. Progressive enhancement geeft meer vorm aan de website, bepaalde features komen beter tot zijn recht en de site ziet er beter uit. Progressive enhancement betekent: hoe meer mogelijkheden jouw webbrowser heeft, hoe beter de website er uit komt te zien. De kans is dan ook groot dat wanneer een website geen of weinig progressive enhancement heeft toegepast, dat de website er dan ook erg statig uit ziet.
 
+Voor meer uitleg over progressive enhancement en voorbeelden hiervan, zie documentatie [week 5](https://github.com/JadeSsst/Blok-TECH/wiki/Front-end-development:-week-5)
+
 ## Homework
 #### Chapter 13: JavaScript And The Browser
 Zonder browsers zou er geen javascript zijn. Computer netwerken zijn er al sinds de jaren 50, maar veel minder geoptimaliseerd dan nu. In 1980 kwam de ontdekking dat het ook mogelijk was om computers met elkaar te kunnen laten communiceren en zo ontstond het internet. 
