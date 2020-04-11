@@ -3,8 +3,11 @@ Tijdens de les heb ik ondezoek gedaan naar progressive enhancement zodat wij als
 
 > Progressive enhancement is a strategy for web design that emphasizes core web page content first. This strategy then progressively adds more nuanced and technically rigorous layers of presentation and features on top of the content as the end-user’s browser/Internet connection allow. — Wikipedia
 
+<img src="https://user-images.githubusercontent.com/24520560/79046956-1adb6f00-7c14-11ea-87eb-55f54da177ad.jpeg" alt="alt text" width="" align="right" height="250x">
+
 Oftewel, progressive enhancement zorgt voor een leukere beleving van de website. Progressive enhancement geeft meer vorm aan de website, bepaalde features komen beter tot zijn recht en de site ziet er beter uit. Progressive enhancement betekent: hoe meer mogelijkheden jouw webbrowser heeft, hoe beter de website er uit komt te zien. De kans is dan ook groot dat wanneer een website geen of weinig progressive enhancement heeft toegepast, dat de website er dan ook erg statig uit ziet.
 
+De afbeelding hiernaast laat goed zijn wat progressive enhancement eigenlijk doet.  
 Voor meer uitleg over progressive enhancement en voorbeelden hiervan, zie documentatie [week 5](https://github.com/JadeSsst/Blok-TECH/wiki/Front-end-development:-week-5)
 
 ## Homework
