@@ -77,12 +77,14 @@ Closure heeft te maken met scope. Eigenlijk is het vrij simpel: wanneer er een f
 
 >A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function’s scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time.
 
+**Oftewel: een closure geeft je toeging tot de scope van een outer function, vanuit een inner function.**
+
 Als we kijken naar onderstaand voorbeeld: er wordt een functie gemaakt, scope wordt gecreëerd. Daarna nog een functie en een andere scope wordt gecreëerd.
 ```js
 function init() {
-  var name = 'Mozilla';                // name is a local variable created by init
-  function displayName() {             // displayName() is the inner function, a closure
-    alert(name);                       // use variable declared in the parent function
+  var name = 'Mozilla';                // name is een local variable 
+  function displayName() {             // displayName() is de inner function, dit is closure 
+    alert(name);                       // closure want: toeging vanuit inner function tot een outer function
   }
   displayName();
 }
