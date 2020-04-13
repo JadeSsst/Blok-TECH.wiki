@@ -138,7 +138,8 @@ HTTPS is veiliger dan HTTP.
 
 #### Bronnen
 - Geeks for Geeks. (2020, 19 februari). Recursive Functions. Geraadpleegd van https://www.geeksforgeeks.org/recursive-functions/  
-- Ahmed, H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd van https://scotch.io/tutorials/understanding-scope-in-javascript#toc-context
+- Ahmed, H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd van https://scotch.io/tutorials/understanding-scope-in-javascript#toc-context  
+- Chisholm, K. (2018, 28 februari). What is the difference between scope and context in JavaScript. Geraadpleegd van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
 
 
 
