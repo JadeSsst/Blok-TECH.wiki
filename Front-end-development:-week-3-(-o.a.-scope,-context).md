@@ -1,5 +1,77 @@
 ## Scope
+Het komt wel eens voor bij programmeren dat er een error message komt als iets van 'variable undefined' terwijl je wel iets aan deze variable hebt toegewezen. Dit heeft te maken met `scope`.  
+Scope houdt in dat variabelen in sommige gedeeltes van de code wel toegankelijk zijn en in sommige gedeeltes niet.
+Als we het hebben over javascript kunnen er twee verschillende soorten scopes zijn: 
+- local scope 
+- global scope
+
+**Global scope**  
+Wanneer variabele gedefinieerd worden buiten een functie hebben we het over de global scope.
+Wat belangrijk is om te weten is dat een variabele in de default modus altijd een glocal scope heeft
+>Variables inside the Global scope can be accessed and altered in any other scope.
+
+Voorbeeld:
+```js
+var name = 'Jade';       // hier wordt de variabele gedefinieerd en een waarde aan toegekend
+
+function logName() {
+    console.log(name);   // Omdat name gedefinieerd is in de global scope, dus beschikbaar vanaf overal, werkt dit
+}
+```
+**Local scope**  
+Wanneer variabelen gedefinieerd worden binnen een functie hebben we het over de local scope. 
+Voorbeeld:
+```js
+function logName() {
+    var name = 'Jade';   // variabele wordt hier gedefinieerd 
+    console.log(name);   // variabele heeft local scope dus dit werkt ook
+}
+```
+Een functie kan meerdere scopes hebben. Dit gebeurt wanneer er functies binnen functies bestaan. De scope is dan telkens anders voor elke functie.
+Voorbeeld:
+```js
+// Global Scope
+function someFunction() {
+    // Local Scope #1
+    function someOtherFunction() {
+        // Local Scope #2
+    }
+}
+```
+**Block statements**
+Block statements creëren geen nieuwe scope. variabelen die gedefinieerd zijn binnen een block statement blijven in de scope waar ze al in zaten. Block statements zijn `if`, `while`, `switch` en `for`.
+Voorbeeld:
+```js
+if (true) {              // blocks statement if maakt geen nieuwe scope aan. 
+    var name = 'Jade';   // name is dus in de global scope
+}
+console.log(name);       // werkt dus omdat name in de global scope zit
+```
+
 ## Context
+Context lijkt een beetje op scope, maar toch is het anders.
+>Scope pertains to the visibility of variables, and context refers to the object to which a function belongs.
+
+De conclusie is dus: context verwijst naar het object waartoe een functie behoort. Wanneer het woordje `this` voorkomt in javascript code weten we dat het over context gaat.
+
+Voorbeeld van context in local scope. In local scope verwijst het woordje `this` ALTIJD naar het window object; oftewel het object met de eigenschappen die betrekking hebben op het huidige DOM-document
+```js
+console.log(this);      
+
+function logFunction() {
+    console.log(this);   // in global scope EN logFunction() is geen property van een object, dus doet het
+}
+logFunction(); 
+```
+Voorbeeld in local scope:
+```js
+class User {
+    logName() {
+        console.log(this);
+    }
+}
+(new User).logName();    // logs User {}, want (this) verwijst naar een object in de local scope dus gaat over context
+```
 
 ## In klas behandeld
 ### Recursion
@@ -65,7 +137,9 @@ HTTPS is veiliger dan HTTP.
 > HTTPS prevents other people from impersonating the website you are trying to talk to and from snooping on your communication. 
 
 #### Bronnen
-- Geeks for Geeks. (2020, 19 februari). Recursive Functions. Geraadpleegd van https://www.geeksforgeeks.org/recursive-functions/
+- Geeks for Geeks. (2020, 19 februari). Recursive Functions. Geraadpleegd van https://www.geeksforgeeks.org/recursive-functions/  
+- Ahmed, H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd van https://scotch.io/tutorials/understanding-scope-in-javascript#toc-context
+
 
 
 
